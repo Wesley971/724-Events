@@ -2,7 +2,7 @@
 
 Site vitrine d'une agence événementielle, livré avec des bugs. Ma mission, dans le cadre de la formation OpenClassrooms : les trouver et les corriger, tests à l'appui.
 
-**[Voir le site en ligne](https://wesley971.github.io/P-10-724events/)**
+**[Voir le site en ligne](https://wesley971.github.io/724-Events/)**
 
 ![Accueil de 724 Events : carrousel des événements à la une](docs/screenshots/accueil.jpg)
 
